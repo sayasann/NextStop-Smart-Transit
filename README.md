@@ -15,6 +15,7 @@
 
 ## 📌 Overview
 
+
 **NextStop** is a comprehensive IoT (Internet of Things) project that digitizes the communication between public transport vehicles and transit stations. The hardware layer consists of two **ESP32** microcontrollers (Smart Bus and Smart Station) communicating asynchronously via the MQTT protocol. The software layer features a **Spring Boot** backend architecture that listens to this data stream, processes the telemetry, and persists it into a database.
 
 ## 🏗️ System Architecture
